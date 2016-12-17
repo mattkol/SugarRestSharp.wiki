@@ -10,7 +10,7 @@ SugarRestSharp request - SugarRestResponse [class](https://github.com/mattkol/Su
 | Error   | Formatted error returned from RestSharp or error in internal processing.     | The error model is of type [ErrorResponse](https://github.com/mattkol/SugarRestSharp/blob/master/SugarRestSharpSolution/SugarRestSharp/RestApiCalls/Responses/ErrorResponse.cs).   |
 
 ### Data Property Value
-| Request Type | Value | Comment |
+| Request Type | Value Type | Comment |
 | :---         |     :---      | :--- |
 | ReadById         |    Entity data     | Module entity data (e.g [Account] object). |
 | BulkRead         |    Entity collection data | Module entity collection data (e.g List<[Account]> objects).  |
