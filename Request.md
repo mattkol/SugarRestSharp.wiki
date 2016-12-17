@@ -7,7 +7,7 @@ SugarRestSharp request - SugarRestRequest [class](https://github.com/mattkol/Sug
 | Password     | REST API Password        |       |
 | ModuleName     | Module name        | e.g - "Acccounts", "Leads", "Cases"    |
 | Password     | REST API Password        |       |
-| [RequestType](https://github.com/mattkol/SugarRestSharp/blob/master/SugarRestSharpSolution/SugarRestSharp/RequestType.cs)     | REST API method        | The request type used maps to appropriate [SugarCRM methods](http://support.sugarcrm.com/Documentation/Sugar_Developer/Sugar_Developer_Guide_6.7/Application_Framework/Web_Services/Method_Calls/)        |
+| [RequestType](Request Types)     | REST API method        | The request type used maps to appropriate [SugarCRM methods](http://support.sugarcrm.com/Documentation/Sugar_Developer/Sugar_Developer_Guide_6.7/Application_Framework/Web_Services/Method_Calls/)        |
 | Parameter     | Request parameter        | Parameter is based on request types.    |
-| [Options](https://github.com/mattkol/SugarRestSharp/blob/master/SugarRestSharpSolution/SugarRestSharp/Options.cs)     | query, select_fields, link_name_to_fields_array, offset,   max_results      |       |
+| [Options](Options)     | query, select_fields, link_name_to_fields_array, offset,   max_results      |       |
 | ValidationMessage     |        | Request validation message, if request is not valid.      |
