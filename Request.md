@@ -1,1 +1,1 @@
-Request
+SugarRestSharp request - SuagrRestRequest [class](https://github.com/mattkol/SugarRestSharp/blob/master/SugarRestSharpSolution/SugarRestSharp/SugarRestRequest.cs) has the following properties:
