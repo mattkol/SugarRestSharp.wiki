@@ -9,7 +9,9 @@ SugarRestSharp request - SugarRestResponse [class](https://github.com/mattkol/Su
 | StatusCode   | Http status code returned by RestSharp or exception returned.     | Ok (200) is only valid status code.    |
 | Error   | Formatted error returned from RestSharp or error in internal processing.     | The error model is of type [ErrorResponse](https://github.com/mattkol/SugarRestSharp/blob/master/SugarRestSharpSolution/SugarRestSharp/RestApiCalls/Responses/ErrorResponse.cs).   |
 
-### Data Property Value
+
+
+#### Data Property Value
 | Request Type | Value Type | Comment |
 | :---         |     :---      | :--- |
 | ReadById         |    Entity data     | Module entity data (e.g [Account] object). |
