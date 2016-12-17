@@ -1,6 +1,6 @@
 **SugarRestSharp**
 
-* [Home](Welcome to the SugarRestSharp wiki!)
+* [Home](Welcome to SugarRestSharp wiki!)
 * [Request](Request)
 * [Response](Response)
 * [Options](Options)
