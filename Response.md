@@ -3,7 +3,7 @@ SugarRestSharp request - SugarRestResponse [class](https://github.com/mattkol/Su
 | Property | Description | Comment |
 | :---         |     :---      | :--- |
 | Data   | Formatted data returned by RestSharp     | See more info below.    |
-| JData   | Formatted json data returned by RestSharp     | This is same as "Data" but in json. It also has only values for selected fields if set in [Options](Options). |
+| JData   | Formatted json data returned by RestSharp     | This is same as "Data" but in json. It also has only values for selected fields if set in [Options](Request Options). |
 | JsonRawRequest   | Raw json request as is sent to RestSharp     | This can be useful for diagnostic purposes.   |
 | JsonRawResponse   | Raw json response as is returned from RestSharp     | This can be useful for diagnostic purposes and alternative deserialization.   |
 | StatusCode   | Http status code returned by RestSharp or exception returned.     | Ok (200) is only valid status code.    |
