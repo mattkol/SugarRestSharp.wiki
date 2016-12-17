@@ -2,7 +2,7 @@ SugarRestSharp request - SugarRestRequest [class](https://github.com/mattkol/Sug
 
 | Property | SugarCRM mapping | Comment |
 | :---         |     :---      | :--- |
-| Url   | REST API Url     | Sample -\n http://191.101.224.189/sugar/service/v4_1/rest.php    |
+| Url   | REST API Url     | Sample - http://baseurl/sugar/service/v4_1/rest.php    |
 | Username     | REST API Username        |       |
 | Password     | REST API Password        |       |
 | ModuleName     | Module name        | Sample - "Acccounts", "Leads", "Cases"    |
