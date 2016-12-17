@@ -1,5 +1,5 @@
 ## Basic Usage
-This sample usage shows how to read "Cases" module data. It highlights usage of fields selection option. For more request options make changes to the [request options](Request Options).
+This sample usage shows how to read "Contacts" module data by page. It highlights usage of fields selection option. For more request options make changes to the [request options](Request Options).
 ```cs
 using SugarRestSharp;
 
@@ -7,69 +7,72 @@ string url = "http://191.101.224.189/sugar/service/v4_1/rest.php";
 string username = "will";
 string password = "will";
 
-string moduleName = "Cases";
-
 var client = new SugarRestClient(url, username, password);
-var request = new SugarRestRequest(moduleName, RequestType.BulkRead);
-
-// Parameter can be set to null or leave unset.
-request.Parameter = null;
+var request = new SugarRestRequest(RequestType.PagedRead);
 
 // Select fields.
 List<string> selectFields = new List<string>();
-selectFields.Add(nameof(Case.Id));
-selectFields.Add(nameof(Case.Name));
+selectFields.Add(nameof(Contact.FirstName));
 
 // You can mix C# type and json type.
-selectFields.Add("status");
-selectFields.Add("created_by");
+selectFields.Add("last_name");
 
 request.Options.SelectFields = selectFields;
 
-// Select only 5 entities.
-// 5 is maximum, if all cases less than 5, less than 5 will be returned.
-request.Options.MaxResult = 5;
-SugarRestResponse response = client.Execute(request);
+// Sets page options
+request.Options.CurrentPage = 1;
+request.Options.NumberPerPage = 10;
+SugarRestResponse response = await client.ExecuteAsync<Contact>(request);
 
 ```
 
 ### Response (Data)
 ```cs
-List<Case> cases = (List<Case>)response.Data;
+List<Contact> contacts = (List<Contact>)response.Data;
 ```
 
 ### Response (JData)
 ```json
 [
   {
-    "id": "10fff1e1-c0fa-6ea1-56bb-5777b523ca95",
-    "name": "Need assistance with large customization",
-    "status": "New",
-    "created_by": "1"
+    "first_name": "Casandra",
+    "last_name": "Adamek"
   },
   {
-    "id": "162e01d1-a3a9-9bd1-8ce4-5777b5a9fc95",
-    "name": "System not responding",
-    "status": "Rejected",
-    "created_by": "1"
+    "first_name": "Jerry",
+    "last_name": "Allaire"
   },
   {
-    "id": "1633cd12-7ef4-dcc0-a28c-5777b5ec8115",
-    "name": "System not responding",
-    "status": "Closed",
-    "created_by": "1"
+    "first_name": "Clayton",
+    "last_name": "Antonucci"
   },
   {
-    "id": "24aac5a6-bbb7-03e7-6f9d-5777b511d38a",
-    "name": "Need to purchase additional licenses",
-    "status": "New",
-    "created_by": "1"
+    "first_name": "Isabel",
+    "last_name": "Babineaux"
   },
   {
-    "id": "2c8d193b-8c5b-8cb4-1972-5777b528a47b",
-    "name": "Need to purchase additional licenses",
-    "status": "Pending Input",
-    "created_by": "1"
+    "first_name": "Antionette",
+    "last_name": "Bak"
+  },
+  {
+    "first_name": "Jenifer",
+    "last_name": "Bane"
+  },
+  {
+    "first_name": "Fidel",
+    "last_name": "Barbeau"
+  },
+  {
+    "first_name": "Pauline",
+    "last_name": "Beall"
+  },
+  {
+    "first_name": "Norman",
+    "last_name": "Beals"
+  },
+  {
+    "first_name": "Jeremy",
+    "last_name": "Beazley"
   }
 ]
 ```
@@ -96,7 +99,7 @@ List<Case> cases = (List<Case>)response.Data;
     },
     {
       "name": "rest_data",
-      "value": "{\"session\":\"lraj27dei2lu66aagipoi27qf4\",\"module_name\":\"Cases\",\"query\":\"\",\"order_by\":\"\",\"offset\":0,\"select_fields\":[\"id\",\"name\",\"status\",\"created_by\"],\"link_name_to_fields_array\":\"\",\"max_results\":5,\"deleted\":0,\"favorites\":false}",
+      "value": "{\"session\":\"4cokjaoulof3gq9321e3614ks0\",\"module_name\":\"Contacts\",\"query\":\"\",\"order_by\":\"\",\"offset\":0,\"select_fields\":[\"first_name\",\"last_name\"],\"link_name_to_fields_array\":\"\",\"max_results\":10,\"deleted\":0,\"favorites\":false}",
       "type": "GetOrPost"
     },
     {
@@ -114,7 +117,7 @@ List<Case> cases = (List<Case>)response.Data;
 ```json
 {
   "statusCode": 200,
-  "content": "{\"result_count\":5,\"total_count\":\"50\",\"next_offset\":5,\"entry_list\":[{\"id\":\"10fff1e1-c0fa-6ea1-56bb-5777b523ca95\",\"module_name\":\"Cases\",\"name_value_list\":{\"id\":{\"name\":\"id\",\"value\":\"10fff1e1-c0fa-6ea1-56bb-5777b523ca95\"},\"name\":{\"name\":\"name\",\"value\":\"Need assistance with large customization\"},\"status\":{\"name\":\"status\",\"value\":\"New\"},\"created_by\":{\"name\":\"created_by\",\"value\":\"1\"}}},{\"id\":\"162e01d1-a3a9-9bd1-8ce4-5777b5a9fc95\",\"module_name\":\"Cases\",\"name_value_list\":{\"id\":{\"name\":\"id\",\"value\":\"162e01d1-a3a9-9bd1-8ce4-5777b5a9fc95\"},\"name\":{\"name\":\"name\",\"value\":\"System not responding\"},\"status\":{\"name\":\"status\",\"value\":\"Rejected\"},\"created_by\":{\"name\":\"created_by\",\"value\":\"1\"}}},{\"id\":\"1633cd12-7ef4-dcc0-a28c-5777b5ec8115\",\"module_name\":\"Cases\",\"name_value_list\":{\"id\":{\"name\":\"id\",\"value\":\"1633cd12-7ef4-dcc0-a28c-5777b5ec8115\"},\"name\":{\"name\":\"name\",\"value\":\"System not responding\"},\"status\":{\"name\":\"status\",\"value\":\"Closed\"},\"created_by\":{\"name\":\"created_by\",\"value\":\"1\"}}},{\"id\":\"24aac5a6-bbb7-03e7-6f9d-5777b511d38a\",\"module_name\":\"Cases\",\"name_value_list\":{\"id\":{\"name\":\"id\",\"value\":\"24aac5a6-bbb7-03e7-6f9d-5777b511d38a\"},\"name\":{\"name\":\"name\",\"value\":\"Need to purchase additional licenses\"},\"status\":{\"name\":\"status\",\"value\":\"New\"},\"created_by\":{\"name\":\"created_by\",\"value\":\"1\"}}},{\"id\":\"2c8d193b-8c5b-8cb4-1972-5777b528a47b\",\"module_name\":\"Cases\",\"name_value_list\":{\"id\":{\"name\":\"id\",\"value\":\"2c8d193b-8c5b-8cb4-1972-5777b528a47b\"},\"name\":{\"name\":\"name\",\"value\":\"Need to purchase additional licenses\"},\"status\":{\"name\":\"status\",\"value\":\"Pending Input\"},\"created_by\":{\"name\":\"created_by\",\"value\":\"1\"}}}],\"relationship_list\":[]}",
+  "content": "{\"result_count\":10,\"total_count\":\"202\",\"next_offset\":10,\"entry_list\":[{\"id\":\"5d94eba9-7d74-3d5b-ea4c-5777b52d4aa8\",\"module_name\":\"Contacts\",\"name_value_list\":{\"first_name\":{\"name\":\"first_name\",\"value\":\"Casandra\"},\"last_name\":{\"name\":\"last_name\",\"value\":\"Adamek\"}}},{\"id\":\"5f15a083-8425-522a-ccae-5777b5d642be\",\"module_name\":\"Contacts\",\"name_value_list\":{\"first_name\":{\"name\":\"first_name\",\"value\":\"Jerry\"},\"last_name\":{\"name\":\"last_name\",\"value\":\"Allaire\"}}},{\"id\":\"ca515799-217f-2f08-8941-5777b5c7121d\",\"module_name\":\"Contacts\",\"name_value_list\":{\"first_name\":{\"name\":\"first_name\",\"value\":\"Clayton\"},\"last_name\":{\"name\":\"last_name\",\"value\":\"Antonucci\"}}},{\"id\":\"c62d3b57-4cbb-48f1-c7cf-5777b514e6c2\",\"module_name\":\"Contacts\",\"name_value_list\":{\"first_name\":{\"name\":\"first_name\",\"value\":\"Isabel\"},\"last_name\":{\"name\":\"last_name\",\"value\":\"Babineaux\"}}},{\"id\":\"43853b34-d868-b2c2-0ff4-5777b5e93bf2\",\"module_name\":\"Contacts\",\"name_value_list\":{\"first_name\":{\"name\":\"first_name\",\"value\":\"Antionette\"},\"last_name\":{\"name\":\"last_name\",\"value\":\"Bak\"}}},{\"id\":\"68e97780-40ca-16e3-ba85-5777b5c2ebdb\",\"module_name\":\"Contacts\",\"name_value_list\":{\"first_name\":{\"name\":\"first_name\",\"value\":\"Jenifer\"},\"last_name\":{\"name\":\"last_name\",\"value\":\"Bane\"}}},{\"id\":\"ebe8fa2f-388c-f224-68bb-5777b5ce19a2\",\"module_name\":\"Contacts\",\"name_value_list\":{\"first_name\":{\"name\":\"first_name\",\"value\":\"Fidel\"},\"last_name\":{\"name\":\"last_name\",\"value\":\"Barbeau\"}}},{\"id\":\"18c96bca-d74d-9d9b-5711-5777b58059db\",\"module_name\":\"Contacts\",\"name_value_list\":{\"first_name\":{\"name\":\"first_name\",\"value\":\"Pauline\"},\"last_name\":{\"name\":\"last_name\",\"value\":\"Beall\"}}},{\"id\":\"a55e2d30-3904-1a11-7b1a-5777b53dcc8f\",\"module_name\":\"Contacts\",\"name_value_list\":{\"first_name\":{\"name\":\"first_name\",\"value\":\"Norman\"},\"last_name\":{\"name\":\"last_name\",\"value\":\"Beals\"}}},{\"id\":\"dcc0b00a-56b7-2995-ddc8-5777b59faee6\",\"module_name\":\"Contacts\",\"name_value_list\":{\"first_name\":{\"name\":\"first_name\",\"value\":\"Jeremy\"},\"last_name\":{\"name\":\"last_name\",\"value\":\"Beazley\"}}}],\"relationship_list\":[]}",
   "headers": [
     {
       "Name": "Pragma",
@@ -124,7 +127,7 @@ List<Case> cases = (List<Case>)response.Data;
     },
     {
       "Name": "Content-Length",
-      "Value": "1643",
+      "Value": "2033",
       "Type": 3,
       "ContentType": null
     },
@@ -142,7 +145,7 @@ List<Case> cases = (List<Case>)response.Data;
     },
     {
       "Name": "Date",
-      "Value": "Sat, 17 Dec 2016 21:40:10 GMT",
+      "Value": "Sat, 17 Dec 2016 21:56:52 GMT",
       "Type": 3,
       "ContentType": null
     },
@@ -154,7 +157,7 @@ List<Case> cases = (List<Case>)response.Data;
     },
     {
       "Name": "Set-Cookie",
-      "Value": "PHPSESSID=lraj27dei2lu66aagipoi27qf4; path=\/",
+      "Value": "PHPSESSID=4cokjaoulof3gq9321e3614ks0; path=\/",
       "Type": 3,
       "ContentType": null
     },
