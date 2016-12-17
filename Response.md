@@ -12,5 +12,17 @@ SugarRestSharp request - SugarRestResponse [class](https://github.com/mattkol/Su
 ### Data Property Value
 | Request Type | Value | Comment |
 | :---         |     :---      | :--- |
-| ReadById         |    Entity data     | Module entity data (e.g [Account](https://github.com/mattkol/SugarRestSharp/blob/master/SugarRestSharpSolution/SugarRestSharp/SugarCrmModels/Account.cs) object. |
-| BulkRead         |    Id      | Module identifier string value. |
+| ReadById         |    Entity data     | Module entity data (e.g [Account] object). |
+| BulkRead         |    Entity collection data | Module entity collection data (e.g List<[Account]> objects).  |
+| PagedRead         |    Entity collection data | Module entity collection data (e.g List<[Account]> objects).  |
+| Create         |    Module id     | Module entity identifier in string. |
+| BulkCreate         |  Module id collection | Module identifier collection data (e.g IList in string).  |
+| Update         |    Module id     | Module entity identifier in string. |
+| BulkUpdate         |    Module id collection | Module identifier collection data (e.g IList in string).  |
+| Delete        |    Module id     | Module entity identifier in string. |
+| LinkedReadById       |  Entity data     | Module entity data (e.g [CustomAccount] object). |
+| LinkedBulkRead       |  Entity collection data | Module entity collection data (e.g List<[CustomAccount]> objects).  |
+
+[Account]: https://github.com/mattkol/SugarRestSharp/blob/master/SugarRestSharpSolution/SugarRestSharp/SugarCrmModels/Account.cs
+
+[CustomAccount]: https://github.com/mattkol/SugarRestSharp/blob/master/SugarRestSharpSolution/SugarRestSharp.IntegrationTests/CustomModels/CustomAcccount1.cs
