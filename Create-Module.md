@@ -30,9 +30,6 @@ selectFields.Add(nameof(Bug.Status));
 
 request.Options.SelectFields = selectFields;
 
-// Select only 5 entities.
-// 5 is maximum, if all cases less than 5, less than 5 will be returned.
-request.Options.MaxResult = 5;
 SugarRestResponse response = client.Execute(request);
 
 ```
