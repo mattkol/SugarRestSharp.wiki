@@ -6,8 +6,8 @@ The C# module classes generated can be found at SugarRestSharp project at [Sugar
 
 * [Request](Request)
 * [Request Types](Request Types)
+* [Request Options](Request Options)
 * [Response](Response)
-* [Options](Options)
 * [Read Module By Id](Read Module By Id)
 * [Read Module Collection By Page](Read Module Collection By Page)
 * [Read Module Collection](Read Module Collection)
