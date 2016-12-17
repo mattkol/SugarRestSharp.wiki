@@ -9,6 +9,7 @@ SugarRestSharp request type - RequestType [enum class](https://github.com/mattko
 | BulkCreate   | set_entries    | Creates entity collection - request entity collection data must be valid. This is set in [SugarRestRequest] parameter.     |
 | Update   | set_entry     | Updates entity collection - request entity data must be valid. This is set in [SugarRestRequest] parameter.     |
 | BulkUpdate   | set_entries    | Updates entity collection - request entity collection data must be valid. This is set in [SugarRestRequest] parameter.     |
+| Delete   | set_entry    | Deletes entity - request module id must be valid. This is set in [SugarRestRequest] parameter.   |
 | LinkedReadById   | get_entry    | Reads entity - request module id must be valid. This is set in [SugarRestRequest] parameter. The linked module info must be set in [Options](Options).    |
 | LinkedBulkRead   | get_entry_list    | Reads entity collection. The linked module info must be set in [Options](Options).    |
 
