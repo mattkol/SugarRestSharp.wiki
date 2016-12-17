@@ -1,7 +1,8 @@
 **SugarRestSharp**
 
-* [Home](Welcome to SugarRestSharp wiki!)
+* [Home](Home)
 * [Request](Request)
+* [Request Types](Request Types)
 * [Response](Response)
 * [Options](Options)
 * [Read Module By Id](Read Module By Id)
