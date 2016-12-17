@@ -1,1 +1,13 @@
 SugarRestSharp request - SugarRestRequest [class](https://github.com/mattkol/SugarRestSharp/blob/master/SugarRestSharpSolution/SugarRestSharp/SugarRestRequest.cs) has the following properties:
+
+| Property | SugarCRM mapping | Comment |
+| :---         |     :---      | :--- |
+| Url   | REST API Url     | Sample - http://191.101.224.189/sugar/service/v4_1/rest.php    |
+| Username     | REST API Username        |       |
+| Password     | REST API Password        |       |
+| ModuleName     | Module name        | Sample - "Acccounts", "Leads", "Cases"    |
+| Password     | REST API Password        |       |
+| [RequestType](https://github.com/mattkol/SugarRestSharp/blob/master/SugarRestSharpSolution/SugarRestSharp/RequestType.cs)     | REST API method        | The request type used maps to appropriate [SugarCRM methods](http://support.sugarcrm.com/Documentation/Sugar_Developer/Sugar_Developer_Guide_6.7/Application_Framework/Web_Services/Method_Calls/)        |
+| Parameter     | Request parameter        |       |
+| [Options](https://github.com/mattkol/SugarRestSharp/blob/master/SugarRestSharpSolution/SugarRestSharp/Options.cs)     | query, select_fields, link_name_to_fields_array, offset,   max_results      |       |
+| ValidationMessage     |        | Request validation message, if request is not valid.      |
