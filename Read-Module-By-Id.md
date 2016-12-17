@@ -1,5 +1,8 @@
 ## Basic Usage
 This sample usage shows how to read "Leads" module data by Id. For more request options make changes to the [request options](Request Options).
+
+This implements the **_get_entry_** SugarCRM REST API method.
+
 ```cs
 using SugarRestSharp;
 
