@@ -1,7 +1,5 @@
 SugarRestSharp request type - RequestType [enum class](https://github.com/mattkol/SugarRestSharp/blob/master/SugarRestSharpSolution/SugarRestSharp/RequestType.cs) has the following types:
 
-For more on SugarCRM methods used check - [SugarCRM methods](http://support.sugarcrm.com/Documentation/Sugar_Developer/Sugar_Developer_Guide_6.7/Application_Framework/Web_Services/Method_Calls/)
-
 | Type | SugarCRM method | Comment |
 | :---         |     :---      | :--- |
 | ReadById   | get_entry    |  Reads entity - request module Id must be valid. This is set in [SugarRestRequest] parameter.   |
@@ -13,6 +11,9 @@ For more on SugarCRM methods used check - [SugarCRM methods](http://support.suga
 | BulkUpdate   | set_entries    | Updates entity collection - request entity collection data must be valid. This is set in [SugarRestRequest] parameter.     |
 | LinkedReadById   | get_entry    | Reads entity - request module id must be valid. This is set in [SugarRestRequest] parameter. The linked module info must be set in [Options](Options).    |
 | LinkedBulkRead   | get_entry_list    | Reads entity collection. The linked module info must be set in [Options](Options).    |
+
+
+For more on SugarCRM methods used check - [SugarCRM methods](http://support.sugarcrm.com/Documentation/Sugar_Developer/Sugar_Developer_Guide_6.7/Application_Framework/Web_Services/Method_Calls/)
 
 
 [SugarRestRequest]: https://github.com/mattkol/SugarRestSharp/blob/master/SugarRestSharpSolution/SugarRestSharp/SugarRestRequest.cs
