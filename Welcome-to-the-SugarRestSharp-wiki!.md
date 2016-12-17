@@ -4,4 +4,18 @@ The model generator is implemented in the SugarCrm.PocoGen project. Sample proje
 
 The C# module classes generated can be found at SugarRestSharp project at [SugarCrmModels folder](https://github.com/mattkol/SugarRestSharp/tree/master/SugarRestSharpSolution/SugarRestSharp/SugarCrmModels).
 
+* [Request](Request)
+* [Response](Response)
+* [Options](Options)
+* [Read Module By Id](Read Module By Id)
+* [Read Module Collection By Page](Read Module Collection By Page)
+* [Read Module Collection](Read Module Collection)
+* [Create Module](Create Module)
+* [Create Module Collection](Create Module Collection)
+* [Update Module](Update Module)
+* [Update Module Collection](Update Module Collection)
+* [Delete Module](Delete Module)
+* [Linked Modules](Linked Modules)
+* [Query Options](Query Options)
+
 
