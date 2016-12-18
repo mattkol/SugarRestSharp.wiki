@@ -1,1 +1,29 @@
-ghjhg
+## Basic Usage
+This sample usage shows how to create a "Bugs" module entity data. For more request options make changes to the [request options](Request Options).
+
+This implements the **_set_entry_** SugarCRM REST API method.
+
+```cs
+
+
+```
+
+### Response (Data)
+```cs 
+string createdBugId = (string)response.Data;
+```
+
+### Response (JData)
+```cs 
+string createdBugId = (string)response.Data;
+```
+
+### Response (JsonRawRequest)
+```cs 
+string createdBugId = (string)response.Data;
+```
+
+### Response (JsonRawResponse)
+```cs 
+string createdBugId = (string)response.Data;
+```
