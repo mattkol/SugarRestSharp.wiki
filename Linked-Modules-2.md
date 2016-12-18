@@ -51,7 +51,7 @@ using Newtonsoft.Json;
 using SugarRestSharp.Models;
 using System.Collections.Generic;
 
-public class CustomAcccount2 : Account
+public class CustomAcccount : Account
 {
     [JsonProperty(PropertyName = "contacts")]
     public virtual List<Contact> ContactLink { get; set; }
@@ -69,46 +69,136 @@ public class CustomAcccount2 : Account
 Data = null;
 
 // Deserialize json data to custom object
-List<CustomAcccount2> customAccounts = JsonConvert.DeserializeObject<List<CustomAcccount2>>(response.JData);
+List<CustomAcccount> customAccounts = JsonConvert.DeserializeObject<List<CustomAcccount>>(response.JData);
 ```
 
 ### Response (JData)
 ```cs 
 [
   {
-    "id": "1e0eec64-8cc6-58ff-57f1-58533731b145",
-    "name": "New SugarRestSharp Acccount 1 10397",
-    "industry": "Manufacturing",
-    "website": "www.sugarrestsharp1.com",
-    "shipping_address_city": "Los Angeles"
+    "id": "28270ac1-2a6b-e674-b751-5777b5c57439",
+    "name": "X-Sell Holdings",
+    "industry": "Banking",
+    "website": "www.qaqa.co.uk",
+    "shipping_address_city": "Santa Fe",
+    "contacts": [
+      {
+        "first_name": "Benedict",
+        "last_name": "Vanzandt",
+        "title": "VP Sales",
+        "description": "",
+        "primary_address_postalcode": "93781"
+      },
+      {
+        "first_name": "Roxie",
+        "last_name": "Stamps",
+        "title": "IT Developer",
+        "description": "",
+        "primary_address_postalcode": "18342"
+      },
+      {
+        "first_name": "Dick",
+        "last_name": "Shipe",
+        "title": "Director Operations",
+        "description": "",
+        "primary_address_postalcode": "65363"
+      },
+      {
+        "first_name": "Buck",
+        "last_name": "Fraley",
+        "title": "Senior Product Manager",
+        "description": "",
+        "primary_address_postalcode": "23391"
+      },
+      {
+        "first_name": "Florence",
+        "last_name": "Klimas",
+        "title": "Director Operations",
+        "description": "",
+        "primary_address_postalcode": "45224"
+      },
+      {
+        "first_name": "Cheryl",
+        "last_name": "Coniglio",
+        "title": "Director Operations",
+        "description": "",
+        "primary_address_postalcode": "25516"
+      }
+    ]
   },
   {
-    "id": "2bacf683-bcd1-6ae1-6a30-584c08050635",
-    "name": "New SugarRestSharp Acccount 10874",
-    "industry": "Manufacturing",
-    "website": "www.sugarrestsharp.com",
-    "shipping_address_city": "Los Angeles"
+    "id": "54bf59bc-ec61-1860-a97e-5777b5e92066",
+    "name": "Southern Realty",
+    "industry": "Telecommunications",
+    "website": "www.veganqa.tv",
+    "shipping_address_city": "Santa Monica",
+    "contacts": [
+      {
+        "first_name": "Cameron",
+        "last_name": "Vanwingerden",
+        "title": "IT Developer",
+        "description": "",
+        "primary_address_postalcode": "89219"
+      },
+      {
+        "first_name": "Jessica",
+        "last_name": "Mumma",
+        "title": "VP Sales",
+        "description": "",
+        "primary_address_postalcode": "26988"
+      },
+      {
+        "first_name": "Brianna",
+        "last_name": "Gleeson",
+        "title": "VP Operations",
+        "description": "",
+        "primary_address_postalcode": "70525"
+      },
+      {
+        "first_name": "Miles",
+        "last_name": "Gore",
+        "title": "Director Sales",
+        "description": "",
+        "primary_address_postalcode": "82591"
+      },
+      {
+        "first_name": "Georgia",
+        "last_name": "Brendel",
+        "title": "Director Sales",
+        "description": "",
+        "primary_address_postalcode": "63582"
+      }
+    ]
   },
   {
-    "id": "38c36bba-afa3-a742-f5db-585337c9dd7e",
-    "name": "New SugarRestSharp Acccount 2 10397",
-    "industry": "Fishing",
-    "website": "www.sugarrestsharp2.com",
-    "shipping_address_city": "New York"
-  },
-  {
-    "id": "41b0798e-1735-dbdc-1968-5853374488d7",
-    "name": "New SugarRestSharp Acccount 3 10397",
-    "industry": "Finance",
-    "website": "www.sugarrestsharp3.com",
-    "shipping_address_city": "New Orlean"
-  },
-  {
-    "id": "442b369b-b341-7f9e-9ab2-5853377c67d9",
-    "name": "New SugarRestSharp Acccount 4 10397",
-    "industry": "Computing",
-    "website": "www.sugarrestsharp4.com",
-    "shipping_address_city": "New Orlean"
+    "id": "66a60fba-47e4-9a8c-0774-5777b5c6aac9",
+    "name": "A.G. Parr PLC",
+    "industry": "Shipping",
+    "website": "www.beanskid.it",
+    "shipping_address_city": "Salt Lake City",
+    "contacts": [
+      {
+        "first_name": "Curt",
+        "last_name": "Turbeville",
+        "title": "VP Operations",
+        "description": "",
+        "primary_address_postalcode": "55320"
+      },
+      {
+        "first_name": "Jerry",
+        "last_name": "Allaire",
+        "title": "Director Sales",
+        "description": "",
+        "primary_address_postalcode": "77801"
+      },
+      {
+        "first_name": "Lillian",
+        "last_name": "Toombs",
+        "title": "VP Operations",
+        "description": "",
+        "primary_address_postalcode": "23790"
+      }
+    ]
   }
 ]
 ```
@@ -135,7 +225,7 @@ List<CustomAcccount2> customAccounts = JsonConvert.DeserializeObject<List<Custom
     },
     {
       "name": "rest_data",
-      "value": "{\"session\":\"pel0h8vb8n98773o2smr4rgru1\",\"module_name\":\"Accounts\",\"query\":\"\",\"order_by\":\"\",\"offset\":0,\"select_fields\":[\"id\",\"name\",\"industry\",\"website\",\"shipping_address_city\"],\"link_name_to_fields_array\":[{\"name\":\"contacts\",\"value\":[\"first_name\",\"last_name\",\"title\",\"description\",\"primary_address_postalcode\"]}],\"max_results\":5,\"deleted\":0,\"favorites\":false}",
+      "value": "{\"session\":\"ohhkl3dfq1tj6ldafrj2i3usc0\",\"module_name\":\"Accounts\",\"query\":\"\",\"order_by\":\"\",\"offset\":0,\"select_fields\":[\"id\",\"name\",\"industry\",\"website\",\"shipping_address_city\"],\"link_name_to_fields_array\":[{\"name\":\"contacts\",\"value\":[\"first_name\",\"last_name\",\"title\",\"description\",\"primary_address_postalcode\"]}],\"max_results\":3,\"deleted\":0,\"favorites\":false}",
       "type": "GetOrPost"
     },
     {
@@ -153,7 +243,7 @@ List<CustomAcccount2> customAccounts = JsonConvert.DeserializeObject<List<Custom
 ```cs 
 {
   "statusCode": 200,
-  "content": "{\"result_count\":5,\"total_count\":\"58\",\"next_offset\":5,\"entry_list\":[{\"id\":\"1e0eec64-8cc6-58ff-57f1-58533731b145\",\"module_name\":\"Accounts\",\"name_value_list\":{\"id\":{\"name\":\"id\",\"value\":\"1e0eec64-8cc6-58ff-57f1-58533731b145\"},\"name\":{\"name\":\"name\",\"value\":\"New SugarRestSharp Acccount 1 10397\"},\"industry\":{\"name\":\"industry\",\"value\":\"Manufacturing\"},\"website\":{\"name\":\"website\",\"value\":\"www.sugarrestsharp1.com\"},\"shipping_address_city\":{\"name\":\"shipping_address_city\",\"value\":\"Los Angeles\"}}},{\"id\":\"2bacf683-bcd1-6ae1-6a30-584c08050635\",\"module_name\":\"Accounts\",\"name_value_list\":{\"id\":{\"name\":\"id\",\"value\":\"2bacf683-bcd1-6ae1-6a30-584c08050635\"},\"name\":{\"name\":\"name\",\"value\":\"New SugarRestSharp Acccount 10874\"},\"industry\":{\"name\":\"industry\",\"value\":\"Manufacturing\"},\"website\":{\"name\":\"website\",\"value\":\"www.sugarrestsharp.com\"},\"shipping_address_city\":{\"name\":\"shipping_address_city\",\"value\":\"Los Angeles\"}}},{\"id\":\"38c36bba-afa3-a742-f5db-585337c9dd7e\",\"module_name\":\"Accounts\",\"name_value_list\":{\"id\":{\"name\":\"id\",\"value\":\"38c36bba-afa3-a742-f5db-585337c9dd7e\"},\"name\":{\"name\":\"name\",\"value\":\"New SugarRestSharp Acccount 2 10397\"},\"industry\":{\"name\":\"industry\",\"value\":\"Fishing\"},\"website\":{\"name\":\"website\",\"value\":\"www.sugarrestsharp2.com\"},\"shipping_address_city\":{\"name\":\"shipping_address_city\",\"value\":\"New York\"}}},{\"id\":\"41b0798e-1735-dbdc-1968-5853374488d7\",\"module_name\":\"Accounts\",\"name_value_list\":{\"id\":{\"name\":\"id\",\"value\":\"41b0798e-1735-dbdc-1968-5853374488d7\"},\"name\":{\"name\":\"name\",\"value\":\"New SugarRestSharp Acccount 3 10397\"},\"industry\":{\"name\":\"industry\",\"value\":\"Finance\"},\"website\":{\"name\":\"website\",\"value\":\"www.sugarrestsharp3.com\"},\"shipping_address_city\":{\"name\":\"shipping_address_city\",\"value\":\"New Orlean\"}}},{\"id\":\"442b369b-b341-7f9e-9ab2-5853377c67d9\",\"module_name\":\"Accounts\",\"name_value_list\":{\"id\":{\"name\":\"id\",\"value\":\"442b369b-b341-7f9e-9ab2-5853377c67d9\"},\"name\":{\"name\":\"name\",\"value\":\"New SugarRestSharp Acccount 4 10397\"},\"industry\":{\"name\":\"industry\",\"value\":\"Computing\"},\"website\":{\"name\":\"website\",\"value\":\"www.sugarrestsharp4.com\"},\"shipping_address_city\":{\"name\":\"shipping_address_city\",\"value\":\"New Orlean\"}}}],\"relationship_list\":[{\"link_list\":[]},{\"link_list\":[]},{\"link_list\":[]},{\"link_list\":[]},{\"link_list\":[]}]}",
+  "content": "{\"result_count\":3,\"total_count\":\"50\",\"next_offset\":3,\"entry_list\":[{\"id\":\"28270ac1-2a6b-e674-b751-5777b5c57439\",\"module_name\":\"Accounts\",\"name_value_list\":{\"id\":{\"name\":\"id\",\"value\":\"28270ac1-2a6b-e674-b751-5777b5c57439\"},\"name\":{\"name\":\"name\",\"value\":\"X-Sell Holdings\"},\"industry\":{\"name\":\"industry\",\"value\":\"Banking\"},\"website\":{\"name\":\"website\",\"value\":\"www.qaqa.co.uk\"},\"shipping_address_city\":{\"name\":\"shipping_address_city\",\"value\":\"Santa Fe\"}}},{\"id\":\"54bf59bc-ec61-1860-a97e-5777b5e92066\",\"module_name\":\"Accounts\",\"name_value_list\":{\"id\":{\"name\":\"id\",\"value\":\"54bf59bc-ec61-1860-a97e-5777b5e92066\"},\"name\":{\"name\":\"name\",\"value\":\"Southern Realty\"},\"industry\":{\"name\":\"industry\",\"value\":\"Telecommunications\"},\"website\":{\"name\":\"website\",\"value\":\"www.veganqa.tv\"},\"shipping_address_city\":{\"name\":\"shipping_address_city\",\"value\":\"Santa Monica\"}}},{\"id\":\"66a60fba-47e4-9a8c-0774-5777b5c6aac9\",\"module_name\":\"Accounts\",\"name_value_list\":{\"id\":{\"name\":\"id\",\"value\":\"66a60fba-47e4-9a8c-0774-5777b5c6aac9\"},\"name\":{\"name\":\"name\",\"value\":\"A.G. Parr PLC\"},\"industry\":{\"name\":\"industry\",\"value\":\"Shipping\"},\"website\":{\"name\":\"website\",\"value\":\"www.beanskid.it\"},\"shipping_address_city\":{\"name\":\"shipping_address_city\",\"value\":\"Salt Lake City\"}}}],\"relationship_list\":[{\"link_list\":[{\"name\":\"contacts\",\"records\":[{\"link_value\":{\"first_name\":{\"name\":\"first_name\",\"value\":\"Benedict\"},\"last_name\":{\"name\":\"last_name\",\"value\":\"Vanzandt\"},\"title\":{\"name\":\"title\",\"value\":\"VP Sales\"},\"description\":{\"name\":\"description\",\"value\":\"\"},\"primary_address_postalcode\":{\"name\":\"primary_address_postalcode\",\"value\":\"93781\"}}},{\"link_value\":{\"first_name\":{\"name\":\"first_name\",\"value\":\"Roxie\"},\"last_name\":{\"name\":\"last_name\",\"value\":\"Stamps\"},\"title\":{\"name\":\"title\",\"value\":\"IT Developer\"},\"description\":{\"name\":\"description\",\"value\":\"\"},\"primary_address_postalcode\":{\"name\":\"primary_address_postalcode\",\"value\":\"18342\"}}},{\"link_value\":{\"first_name\":{\"name\":\"first_name\",\"value\":\"Dick\"},\"last_name\":{\"name\":\"last_name\",\"value\":\"Shipe\"},\"title\":{\"name\":\"title\",\"value\":\"Director Operations\"},\"description\":{\"name\":\"description\",\"value\":\"\"},\"primary_address_postalcode\":{\"name\":\"primary_address_postalcode\",\"value\":\"65363\"}}},{\"link_value\":{\"first_name\":{\"name\":\"first_name\",\"value\":\"Buck\"},\"last_name\":{\"name\":\"last_name\",\"value\":\"Fraley\"},\"title\":{\"name\":\"title\",\"value\":\"Senior Product Manager\"},\"description\":{\"name\":\"description\",\"value\":\"\"},\"primary_address_postalcode\":{\"name\":\"primary_address_postalcode\",\"value\":\"23391\"}}},{\"link_value\":{\"first_name\":{\"name\":\"first_name\",\"value\":\"Florence\"},\"last_name\":{\"name\":\"last_name\",\"value\":\"Klimas\"},\"title\":{\"name\":\"title\",\"value\":\"Director Operations\"},\"description\":{\"name\":\"description\",\"value\":\"\"},\"primary_address_postalcode\":{\"name\":\"primary_address_postalcode\",\"value\":\"45224\"}}},{\"link_value\":{\"first_name\":{\"name\":\"first_name\",\"value\":\"Cheryl\"},\"last_name\":{\"name\":\"last_name\",\"value\":\"Coniglio\"},\"title\":{\"name\":\"title\",\"value\":\"Director Operations\"},\"description\":{\"name\":\"description\",\"value\":\"\"},\"primary_address_postalcode\":{\"name\":\"primary_address_postalcode\",\"value\":\"25516\"}}}]}]},{\"link_list\":[{\"name\":\"contacts\",\"records\":[{\"link_value\":{\"first_name\":{\"name\":\"first_name\",\"value\":\"Cameron\"},\"last_name\":{\"name\":\"last_name\",\"value\":\"Vanwingerden\"},\"title\":{\"name\":\"title\",\"value\":\"IT Developer\"},\"description\":{\"name\":\"description\",\"value\":\"\"},\"primary_address_postalcode\":{\"name\":\"primary_address_postalcode\",\"value\":\"89219\"}}},{\"link_value\":{\"first_name\":{\"name\":\"first_name\",\"value\":\"Jessica\"},\"last_name\":{\"name\":\"last_name\",\"value\":\"Mumma\"},\"title\":{\"name\":\"title\",\"value\":\"VP Sales\"},\"description\":{\"name\":\"description\",\"value\":\"\"},\"primary_address_postalcode\":{\"name\":\"primary_address_postalcode\",\"value\":\"26988\"}}},{\"link_value\":{\"first_name\":{\"name\":\"first_name\",\"value\":\"Brianna\"},\"last_name\":{\"name\":\"last_name\",\"value\":\"Gleeson\"},\"title\":{\"name\":\"title\",\"value\":\"VP Operations\"},\"description\":{\"name\":\"description\",\"value\":\"\"},\"primary_address_postalcode\":{\"name\":\"primary_address_postalcode\",\"value\":\"70525\"}}},{\"link_value\":{\"first_name\":{\"name\":\"first_name\",\"value\":\"Miles\"},\"last_name\":{\"name\":\"last_name\",\"value\":\"Gore\"},\"title\":{\"name\":\"title\",\"value\":\"Director Sales\"},\"description\":{\"name\":\"description\",\"value\":\"\"},\"primary_address_postalcode\":{\"name\":\"primary_address_postalcode\",\"value\":\"82591\"}}},{\"link_value\":{\"first_name\":{\"name\":\"first_name\",\"value\":\"Georgia\"},\"last_name\":{\"name\":\"last_name\",\"value\":\"Brendel\"},\"title\":{\"name\":\"title\",\"value\":\"Director Sales\"},\"description\":{\"name\":\"description\",\"value\":\"\"},\"primary_address_postalcode\":{\"name\":\"primary_address_postalcode\",\"value\":\"63582\"}}}]}]},{\"link_list\":[{\"name\":\"contacts\",\"records\":[{\"link_value\":{\"first_name\":{\"name\":\"first_name\",\"value\":\"Curt\"},\"last_name\":{\"name\":\"last_name\",\"value\":\"Turbeville\"},\"title\":{\"name\":\"title\",\"value\":\"VP Operations\"},\"description\":{\"name\":\"description\",\"value\":\"\"},\"primary_address_postalcode\":{\"name\":\"primary_address_postalcode\",\"value\":\"55320\"}}},{\"link_value\":{\"first_name\":{\"name\":\"first_name\",\"value\":\"Jerry\"},\"last_name\":{\"name\":\"last_name\",\"value\":\"Allaire\"},\"title\":{\"name\":\"title\",\"value\":\"Director Sales\"},\"description\":{\"name\":\"description\",\"value\":\"\"},\"primary_address_postalcode\":{\"name\":\"primary_address_postalcode\",\"value\":\"77801\"}}},{\"link_value\":{\"first_name\":{\"name\":\"first_name\",\"value\":\"Lillian\"},\"last_name\":{\"name\":\"last_name\",\"value\":\"Toombs\"},\"title\":{\"name\":\"title\",\"value\":\"VP Operations\"},\"description\":{\"name\":\"description\",\"value\":\"\"},\"primary_address_postalcode\":{\"name\":\"primary_address_postalcode\",\"value\":\"23790\"}}}]}]}]}",
   "headers": [
     {
       "Name": "Pragma",
@@ -163,7 +253,7 @@ List<CustomAcccount2> customAccounts = JsonConvert.DeserializeObject<List<Custom
     },
     {
       "Name": "Content-Length",
-      "Value": "2266",
+      "Value": "5627",
       "Type": 3,
       "ContentType": null
     },
@@ -181,7 +271,7 @@ List<CustomAcccount2> customAccounts = JsonConvert.DeserializeObject<List<Custom
     },
     {
       "Name": "Date",
-      "Value": "Sun, 18 Dec 2016 04:11:00 GMT",
+      "Value": "Sun, 18 Dec 2016 12:07:23 GMT",
       "Type": 3,
       "ContentType": null
     },
@@ -193,7 +283,7 @@ List<CustomAcccount2> customAccounts = JsonConvert.DeserializeObject<List<Custom
     },
     {
       "Name": "Set-Cookie",
-      "Value": "PHPSESSID=pel0h8vb8n98773o2smr4rgru1; path=\/",
+      "Value": "PHPSESSID=ohhkl3dfq1tj6ldafrj2i3usc0; path=\/",
       "Type": 3,
       "ContentType": null
     },
