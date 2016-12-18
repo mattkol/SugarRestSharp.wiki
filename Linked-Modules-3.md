@@ -54,7 +54,7 @@ using System.Collections.Generic;
 
 public class CustomAcccount : Account
 {
-    [JsonProperty(PropertyName = "Bugs")]
+    [JsonProperty(PropertyName = "bugs")]
     public virtual List<Bug> ContactLink { get; set; }
 
     [JsonProperty(PropertyName = "cases")]
