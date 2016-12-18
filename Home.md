@@ -16,7 +16,9 @@ The C# module classes generated can be found at SugarRestSharp project at [Sugar
 * [Update Module](Update Module)
 * [Update Module Collection](Update Module Collection)
 * [Delete Module](Delete Module)
-* [Linked Modules](Linked Modules)
-* [Query Options](Query Options)
+* [Linked Modules 1](Linked Modules 1)
+* [Linked Modules 2](Linked Modules 2)
+* [Query Options 1](Query Options 1)
+* [Query Options 2](Query Options 2)
 
 
