@@ -1,5 +1,5 @@
 ## Basic Usage
-This sample usage shows how to read "Cases" module data. It highlights usage of fields selection option. For more request options make changes to the [request options](Request Options).
+This sample usage shows how to read "Cases" module entity collection data. It highlights usage of fields selection option. For more request options make changes to the [Options parameter](Request Options).
 
 This implements the **_get_entry_list_** SugarCRM REST API method.
 
