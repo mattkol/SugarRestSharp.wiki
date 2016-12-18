@@ -1,5 +1,5 @@
 ## Basic Usage
-This sample usage shows how to delete a "Bugs" module entity data. For more request options make changes to the [request options](Request Options).
+This sample usage shows how to delete "Bugs" module entity data. For more request options make changes to the [Options parameter](Request Options).
 
 This implements the **_set_entry_** SugarCRM REST API method.
 
