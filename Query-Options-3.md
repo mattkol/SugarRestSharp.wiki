@@ -1,5 +1,5 @@
 ## Basic Usage
-This sample usage shows how to read "Accounts" module entity collection data with query. Both "query" and "query predicates" as set, but the predicates are ignored. For more request options make changes to the [request options](Request Options).
+This sample usage shows how to read "Accounts" module entity collection data with query. Both "query" and "query predicates" as set, but the predicates are ignored. For more request options make changes to the [Options parameter](Request Options).
 
 This implements the **_get_entry_list_** SugarCRM REST API method setting the **_query_** parameter.
 
