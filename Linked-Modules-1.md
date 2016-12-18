@@ -50,7 +50,7 @@ using Newtonsoft.Json;
 using SugarRestSharp.Models;
 using System.Collections.Generic;
 
-public class CustomAcccount1 : Account
+public class CustomAcccount : Account
 {
     [JsonProperty(PropertyName = "contacts")]
     public virtual List<Contact> ContactLink { get; set; }
@@ -62,7 +62,7 @@ public class CustomAcccount1 : Account
 Data = null;
 
 // Deserialize json data to custom object
-CustomAcccount1 customAccount = JsonConvert.DeserializeObject<CustomAcccount1>(response.JData);
+CustomAcccount customAccount = JsonConvert.DeserializeObject<CustomAcccount>(response.JData);
 ```
 
 ### Response (JData)
