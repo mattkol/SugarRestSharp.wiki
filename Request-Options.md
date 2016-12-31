@@ -6,7 +6,7 @@ SugarRestSharp request - SugarRestRequest Options [class](https://github.com/mat
 | NumberPerPage        |  max_results       | The number of entities to be returned per request. This is required to be set for PagedRead request. This also limits the maximum entity collection to be returned. |
 | MaxResult        |  max_results       | The maximum number of entities to be returned per request. This defaults to 100. |
 | SelectFields        |  select_fields       |  |
-| LinkedModules        |  link_name_to_fields_array      | This sets the link to other modules info. The property also sets optional select fields. The dictionary key is the module name while the value is the optional select fields. Value can be null.   |
+| LinkedModules        |  link_name_to_fields_array      | This sets the link to other modules info. The property also sets optional select fields. The dictionary key is the module name (or module C# class type) while the value is the optional select fields. Value can be null.   |
 | Query        |  query      | Raw "where" clause query. E.g- "accounts.name = 'Air Safety Inc' "   |
 | QueryPredicates        |  query      | This is a list of C# query predicate objects. If the "Query" property is set, this value is ignored. See more info below: |
 
