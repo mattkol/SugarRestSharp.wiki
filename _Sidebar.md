@@ -5,7 +5,7 @@
 * [Request-Types](Request-Types)
 * [Request-Options](Request-Options)
 * [Response](Response)
-* [Read Module By Id](Read Module By Id)
+* [Read-Module-By-Id](Read-Module-By-Id)
 * [Read Module Collection By Page](Read Module Collection By Page)
 * [Read Module Collection](Read Module Collection)
 * [Create Module](Create Module)
